@@ -2,7 +2,7 @@ Task Management REST API
 
 Overview
 
-This project is a simple Task Management REST API built with Python and FastAPI. It provides endpoints to manage tasks, including creating new tasks, viewing existing tasks, updating task details, deleting tasks, and filtering tasks based on their status and priority.
+This project is a simple Task Management REST API built with Python and FastAPI. It provides endpoints to manage tasks, including creating new tasks, viewing existing tasks, updating task details, deleting tasks.
 
 The application uses an in-memory Python list to store task data.
 
